@@ -12,6 +12,10 @@ in natural language.
 - Natural language answer generation using Google Gemini API
 - Interactive Streamlit web interface for PDF upload and Q&A
 
+## Demo
+![App Screenshot](Screenshots/app-demo-pg1.png)
+![App Screenshot](Screenshots/app-demo-pg2.png)
+
 ## Tech Stack
 Python · pdfplumber · Tesseract OCR · sentence-transformers · FAISS · Gemini API · Streamlit
 
