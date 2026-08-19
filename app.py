@@ -14,8 +14,8 @@ genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
 gemini_model = genai.GenerativeModel("gemini-flash-latest")
 
 # ---------- CONFIG ----------
-TESSERACT_PATH = os.getenv("TESSERACT_PATH", r"C:\Program Files\Tesseract-OCR\tesseract.exe")
-POPPLER_PATH = os.getenv("POPPLER_PATH", r"C:\Users\manasvi\Downloads\Release-26.02.0-0\poppler-26.02.0\Library\bin")
+TESSERACT_PATH = os.getenv("TESSERACT_PATH", "")
+POPPLER_PATH = os.getenv("POPPLER_PATH", "")
 
 if TESSERACT_PATH:
     pytesseract.pytesseract.tesseract_cmd = TESSERACT_PATH
