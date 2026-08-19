@@ -1,0 +1,8 @@
+pdfplumber
+pytesseract
+pdf2image
+sentence-transformers
+faiss-cpu
+google-generativeai
+python-dotenv
+streamlit
