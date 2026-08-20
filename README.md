@@ -12,6 +12,9 @@ in natural language.
 - Natural language answer generation using Google Gemini API
 - Interactive Streamlit web interface for PDF upload and Q&A
 
+## Live demo
+https://pdf-rag-pipeline-manasvi.streamlit.app/
+
 ## Demo
 ![App Screenshot](screenshots/app-demo-pg1.png)
 ![App Screenshot](screenshots/app-demo-pg2.png)
