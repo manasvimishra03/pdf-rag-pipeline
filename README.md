@@ -15,7 +15,7 @@ in natural language.
 ## Live demo
 https://pdf-rag-pipeline-manasvi.streamlit.app/
 
-## Demo
+## Preview
 ![App Screenshot](screenshots/app-demo-pg1.png)
 ![App Screenshot](screenshots/app-demo-pg2.png)
 
